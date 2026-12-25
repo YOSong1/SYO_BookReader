@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-[최신 버전 내려받기](../../releases/latest)에서 `BookReader-Setup`으로 시작하는 파일을 받아 실행하세요.
+[최신 버전 내려받기](https://github.com/YOSong1/SYO_BookReader/releases/latest)에서 `BookReader-Setup`으로 시작하는 파일을 받아 실행하세요.
 
 - 글씨 크기와 배경색을 바꿀 수 있습니다.
 - 마지막으로 읽던 위치에서 이어 읽습니다.
