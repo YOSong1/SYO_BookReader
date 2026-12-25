@@ -1,0 +1,131 @@
+{
+ "updatedAt": "2026-12-25T02:03:29.402Z",
+ "books": [
+  {
+   "id": 1914,
+   "title": "Python으로 배우는 확률통계와 실험계획법 - 분석부터  LLM 활용까지",
+   "cover": "https://static.wikidocs.net/images/book/statics_final_1_1774070000_1774070205_1774328417_1774358055_1774358201_1775992394.jpg",
+   "hash": "6b781c56c77080aa9b4bb8cfea3fbd0e3265113a266f1d3ac89324e3285836a7"
+  },
+  {
+   "id": 19059,
+   "title": "Gemini & Google Cloud 생성형 AI 앱 개발 핸드북",
+   "cover": "https://static.wikidocs.net/images/book/Gemini_Generated_Image_표지.png",
+   "hash": "038414c3cfdda843f6e2532786d60d2d4fa5104b7f9083af731e67a413007f3c"
+  },
+  {
+   "id": 19558,
+   "title": "ChatGPT로 일하는 법 - 문서·데이터·이미지·자동화까지",
+   "cover": "https://static.wikidocs.net/images/book/ChatGPT업무_1.png",
+   "hash": "ccdde717a3aef3dca801844e24b4a0208eb47b6804dc11449d12fe83f8f4923b"
+  },
+  {
+   "id": 19654,
+   "title": "RAG에서 AI 에이전트까지 — LangChain · LangGraph로 만드는 실전 업무 자동화",
+   "cover": "https://static.wikidocs.net/images/book/coverimage.png",
+   "hash": "b21d9cefe5f0a0336fbd208886c741af656c3536140003db7247a3b2fa0979e5"
+  },
+  {
+   "id": 19567,
+   "title": "클라우드 컴퓨팅 입문: 개념부터 실전 아키텍처까지",
+   "cover": "https://static.wikidocs.net/images/book/corver_1775985833_1775992313.jpg",
+   "hash": "9d8f302b2696e837aa884e7a4db93042e141e19ddc1300cf37aceb0120a9795d"
+  },
+  {
+   "id": 19490,
+   "title": "인공지능에서 생성형 AI까지 — 머신러닝·딥러닝 실습과 ChatGPT·Gemini·Claude 활용 입문",
+   "cover": "https://static.wikidocs.net/images/book/AI_GenAI_corver_1775436638_1775437203_1775992652_1775992659.jpg",
+   "hash": "43eada02d92a9723fe899f89552ee6f1daf04d18f63db773a0d48d2c0bd4b545"
+  },
+  {
+   "id": 19412,
+   "title": "AWS Bedrock 생성형 AI 앱 개발 핸드북: 코드부터 EKS 배포·노코드까지",
+   "cover": "https://static.wikidocs.net/images/book/corver_0902.png",
+   "hash": "e1feafa0688d155448503eb8c6628a0af7be61497025e683bb8e4342f6696b1d"
+  },
+  {
+   "id": 19442,
+   "title": "안드로이드 온디바이스 AI 실전 가이드",
+   "cover": "https://static.wikidocs.net/images/book/안드로이드온디바이스AI_1775437302_1775836515_1775992575.jpg",
+   "hash": "f5f8cb7c0c33d70a7e75ce9b9bbcb5aab5b4cdd4e04d185f3931b38b86f44a67"
+  },
+  {
+   "id": 20705,
+   "title": "Gemini로 일하는 법 — 구글 AI로 완성하는 사무 업무 자동화",
+   "cover": "https://static.wikidocs.net/images/book/Gemini_corver_Image.png",
+   "hash": "1674f5daddc9014bf170ca688eece27e90302350247d1ba96b6320ac2deefb7e"
+  },
+  {
+   "id": 19553,
+   "title": "MCP 서버 실전 가이드 — AI Agent와 업무 시스템을 잇는 표준 프로토콜",
+   "cover": "https://static.wikidocs.net/images/book/Mcp_cover_image_1775835985_1775836188_1775836256_1775836260_1775992368.jpg",
+   "hash": "2f90cbb3e1efd3ff70011dba9363559f832ccd98bd6d782a40382cc681ab23b9"
+  },
+  {
+   "id": 19445,
+   "title": "Claude로 일하는 법 — 업무 활용 가이드 기본편",
+   "cover": "https://static.wikidocs.net/images/book/claude_korea_cover_2bVoxEr_1775432453_1775432524_1775446549_1775446704_1775992611_1_GLlWgua.jpg",
+   "hash": "a00d3581ddda90072074a6d7b35c422607774445086d7c245edeac748051e1ea"
+  },
+  {
+   "id": 21205,
+   "title": "A2A 프로토콜 실전 가이드 — 서로 다른 에이전트를 연결하기",
+   "cover": "https://static.wikidocs.net/images/book/A2A_Corver.png",
+   "hash": "25b7f4afee98f23705b8e8192376edec96f237a0bfd10b5fa3812ab71f570439"
+  },
+  {
+   "id": 20772,
+   "title": "회사의 일을 다시 설계하는 AX — 경영자와 개발자가 함께 만드는 AI 전환 실전 교과서",
+   "cover": "https://static.wikidocs.net/images/book/ai_corver3_1785903286.jpg",
+   "hash": "e7aceb92bee72512f29b2b8083ee2803f7e372e4322c7af80bba736bb08ae37b"
+  },
+  {
+   "id": 19547,
+   "title": "Claude로 일하는 법 — 업무 활용 심화편",
+   "cover": "https://static.wikidocs.net/images/book/advanced_claude_ko_corver_1775835526_1775835536_1775992506.jpg",
+   "hash": "7f1b5a824695a9697eab463f3e89f7281c8b40012ca55bcc3fc6830c60a6886f"
+  },
+  {
+   "id": 20063,
+   "title": "처음 만나는 바이브 코딩 — AI가 작성한 코드로 챗봇과 AI 에이전트 만들기",
+   "cover": "https://static.wikidocs.net/images/book/coverImage_1780727184.jpg",
+   "hash": "f537fc4404da249ebabaef738eb55181aceddb09a9e46691129f6fc00defab3d"
+  },
+  {
+   "id": 19568,
+   "title": "DevOps·MLOps·AIOps 실전 가이드: 설계·구현부터 운영까지",
+   "cover": "https://static.wikidocs.net/images/book/cover_image_wpSHhYS.png",
+   "hash": "2f13dca8a32883b103618720fc6d884d3fcb87c8a16a3972d6daeaed80c8e3c1"
+  },
+  {
+   "id": 19451,
+   "title": "Working with Claude — A Practical Guide to AI at Work Basics",
+   "cover": "https://static.wikidocs.net/images/book/claude_english_cover_1775381845_1775396271_1775446285_1775446302_1775446333_1775446_Swg49D5.jpg",
+   "hash": "fce03ee8d9429d6b1d41d1257af73b39a4e9ccc6b01291e2d576d57232099e4f"
+  },
+  {
+   "id": 19415,
+   "title": "Azure AI HANDBOOK: Microsoft Foundry로 만드는 생성형 AI 애플리케이션",
+   "cover": "https://static.wikidocs.net/images/book/azura_img_1774068435_1774068443_1774070734_1775992443_1775992463.jpg",
+   "hash": "e18a98b017f7f3d85a6ae2afa1eede14051de9d828fb13bc28838a38f0f260b0"
+  },
+  {
+   "id": 19880,
+   "title": "Streamlit으로 만드는 웹 챗봇 페이지 제작",
+   "cover": "https://static.wikidocs.net/images/book/Streamlit_웹페이지_1779770226.jpg",
+   "hash": "22c53b610d92dee13662ffde567f52724b07153fc9f1a2533a6ebc33d01b1a90"
+  },
+  {
+   "id": 19429,
+   "title": "실전 Event Driven 아키텍처 설계",
+   "cover": "https://static.wikidocs.net/images/book/아키텍처설계표지1_1774360159_1775436155_1775992554.jpg",
+   "hash": "3fe9e0cbd4cffbd45f79a513b82a4708f5530586e8ac54a527e20f94ac36f43c"
+  },
+  {
+   "id": 19548,
+   "title": "Working with Claude — A Practical Guide to AI at Work Advanced Edition",
+   "cover": "https://static.wikidocs.net/images/book/advanced_claude_en_corver_1775835508_1775836199_1775992677.jpg",
+   "hash": "32d78f0e2d4910437f1d7d2d1d271f87ec13df3f0e32b2fec88d4fb8f28168f8"
+  }
+ ]
+}
